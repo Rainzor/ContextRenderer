@@ -14,6 +14,7 @@
 <sup>1</sup>USTC &nbsp;·&nbsp; <sup>2</sup>SJTU &nbsp;·&nbsp; <sup>3</sup>UBC &nbsp;·&nbsp; <sup>4</sup>HIT<br>
 <sup>\*</sup>Equal contribution &nbsp;·&nbsp; <sup>†</sup>Corresponding authors
 
+[![Project Page](https://img.shields.io/badge/Project-Page-d98a0b.svg)](https://rainzor.github.io/contextrenderer/)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.25838-b31b1b.svg)](https://arxiv.org/abs/2611.25838)
 [![PDF](https://img.shields.io/badge/Paper-PDF-2563eb.svg)](https://arxiv.org/pdf/2611.25838)
 
