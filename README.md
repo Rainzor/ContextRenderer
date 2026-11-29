@@ -10,7 +10,6 @@
 
 [![Project Page](https://img.shields.io/badge/Project-Page-d98a0b.svg)](https://rainzor.github.io/contextrenderer/)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.25838-b31b1b.svg)](https://arxiv.org/abs/2611.25838)
-[![PDF](https://img.shields.io/badge/Paper-PDF-2563eb.svg)](https://arxiv.org/pdf/2611.25838)
 
 [Runze Wang](https://rainzor.github.io/)<sup>1\*</sup>, [Fei Zha](https://char-1232323.github.io/zhafei.io/)<sup>1\*</sup>, [Bing He](https://github.com/hebing-sjtu)<sup>2\*</sup>, Ke Xu<sup>1</sup>, Zhongyuan Wu<sup>3</sup>,<br>
 [Yuxuan Xie](https://yuxuanxie.github.io/)<sup>4</sup>, Wenzheng Wu<sup>1</sup>, [Zhongyuan Liu](https://digiartomnis.github.io/index.html)<sup>1†</sup>, [Youcheng Cai](https://youchengcai.github.io/)<sup>1†</sup>, [Ligang Liu](http://staff.ustc.edu.cn/~lgliu/)<sup>1</sup>
@@ -20,36 +19,31 @@
 
 </div>
 
+ContextRenderer turns game-engine proxies into video, updating each chunk with the current prompt, subject references, and visual history.
+
 ## News
 
-- **November 2026** · The [paper](https://arxiv.org/abs/2611.25838) and [interactive project page](https://rainzor.github.io/contextrenderer/) are online.
+- **2026-11-28** · Added the overview film and interactive demos to the [project page](https://rainzor.github.io/contextrenderer/).
+- **2026-11-19** · Submitted the [paper to arXiv](https://arxiv.org/abs/2611.25838) and added the first project page with the teaser.
 
-## Results
+## Overview
 
-The same graybox sequence rendered in Western and Xianxia styles.
-
-| Graybox input | Western output | Xianxia output |
-| :---: | :---: | :---: |
-| ![Graybox car beside a wall](assets/previs.jpg) | ![Wooden carriage beside a sunlit wall](assets/western.jpg) | ![Jade carriage beside a courtyard wall](assets/xianxia.jpg) |
+<video src="overview.mp4" poster="assets/film-poster.jpg" controls playsinline preload="metadata" width="100%"></video>
 
 ## Method
-
-Interactive game world models separate executable world evolution from visual generation, using video models to render engine-provided scene representations into detailed observations. During sustained gameplay, however, existing generative renderers struggle to follow changing conditions while preserving visual continuity across diverse proxies and target styles.
-
-We introduce **ContextRenderer**, an autoregressive video diffusion framework that combines refreshed world conditions with compressed visual history:
-
-- **Dynamic-Context Learning (DCL)**: Trains chunk-wise responses to live updates in text prompts, subject references, and engine proxies.
-- **Recurrent History Compression (RHC)**: Maintains multi-rate compressed visual history within a bounded token budget for minute-long interactive rollouts and long-range subject recall.
-- **Cross-Representation Flow Alignment (CRFA)**: Bridges diverse proxy formats (graybox, voxel, low-poly, semantic, depth, etc.) and target worlds through a shared high-fidelity reconstruction.
-- **WorldPrism**: An interaction-centric dataset drawn from agent-built worlds, AAA gameplay, and open-source videos, pairing multiple renderings of shared content with chunk-level annotations.
 
 <p align="center">
   <img src="assets/method-architecture.webp" alt="ContextRenderer Architecture" width="100%">
 </p>
 
+- **Dynamic-Context Learning** trains the renderer to follow changes in prompts, subject references, and proxy frames as play unfolds.
+- **Recurrent History Compression** keeps recent detail and compresses older visual history within a bounded token budget.
+- **Cross-Representation Flow Alignment** connects different proxy formats through a shared high-fidelity reconstruction.
+
 ## Citation
 
-If you find ContextRenderer useful in your research, please consider citing:
+<details>
+<summary>BibTeX</summary>
 
 ```bibtex
 @article{wang2026contextrenderer,
@@ -59,3 +53,5 @@ If you find ContextRenderer useful in your research, please consider citing:
   year={2026}
 }
 ```
+
+</details>
