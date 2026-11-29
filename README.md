@@ -28,7 +28,9 @@ ContextRenderer turns game-engine proxies into video, updating each chunk with t
 
 ## Overview
 
-<video src="overview.mp4" poster="assets/film-poster.jpg" controls playsinline preload="metadata" width="100%"></video>
+[![Watch the ContextRenderer overview film](assets/film-poster.jpg)](https://rainzor.github.io/contextrenderer/#film)
+
+[Watch the film](https://rainzor.github.io/contextrenderer/#film) · [MP4 file](overview.mp4)
 
 ## Method
 
