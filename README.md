@@ -24,17 +24,13 @@
 
 - **November 2026** · The [paper](https://arxiv.org/abs/2611.25838) and [interactive project page](https://rainzor.github.io/contextrenderer/) are online.
 
-## Interactive demos
+## Results
 
-One graybox sequence drives both the Western and Xianxia scenes below. In the [two-world demo](https://rainzor.github.io/contextrenderer/#two), drag the divider during playback to compare how the same movements appear in each world.
+The same graybox sequence rendered in Western and Xianxia styles.
 
 | Graybox input | Western output | Xianxia output |
 | :---: | :---: | :---: |
-| [![Graybox car beside a wall](assets/previs.jpg)](https://rainzor.github.io/contextrenderer/#two) | [![Wooden carriage beside a sunlit wall](assets/western.jpg)](https://rainzor.github.io/contextrenderer/#two) | [![Jade carriage beside a courtyard wall](assets/xianxia.jpg)](https://rainzor.github.io/contextrenderer/#two) |
-
-- **[Long-horizon interaction](https://rainzor.github.io/contextrenderer/#sustained)** — In Harbor, select *Walk away* and then *Return to car* to see the parked sedan leave and re-enter view. Switch to Western to follow the transition from melee combat to driving.
-- **[Proxy and world variations](https://rainzor.github.io/contextrenderer/#mx)** — Pick an action, a proxy, and a world to explore the input representations and rendered appearances.
-- **[Overview film](https://rainzor.github.io/contextrenderer/#film)** — Watch the 79-second tour of the results.
+| ![Graybox car beside a wall](assets/previs.jpg) | ![Wooden carriage beside a sunlit wall](assets/western.jpg) | ![Jade carriage beside a courtyard wall](assets/xianxia.jpg) |
 
 ## Method
 
