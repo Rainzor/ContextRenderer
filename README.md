@@ -30,8 +30,6 @@ ContextRenderer turns game-engine proxies into video, updating each chunk with t
 
 [![Watch the ContextRenderer overview film](assets/film-poster.jpg)](https://rainzor.github.io/contextrenderer/#film)
 
-[Watch the film](https://rainzor.github.io/contextrenderer/#film) · [MP4 file](overview.mp4)
-
 ## Method
 
 <p align="center">
@@ -44,9 +42,6 @@ ContextRenderer turns game-engine proxies into video, updating each chunk with t
 
 ## Citation
 
-<details>
-<summary>BibTeX</summary>
-
 ```bibtex
 @article{wang2026contextrenderer,
   title={ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds},
@@ -55,5 +50,3 @@ ContextRenderer turns game-engine proxies into video, updating each chunk with t
   year={2026}
 }
 ```
-
-</details>
