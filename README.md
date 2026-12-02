@@ -10,6 +10,7 @@
 
 [![Project Page](https://img.shields.io/badge/Project-Page-d98a0b.svg)](https://rainzor.github.io/contextrenderer/)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.25838-b31b1b.svg)](https://arxiv.org/abs/2611.25838)
+![Code & Weights](https://img.shields.io/badge/Code%20%26%20Weights-Coming%20Soon-6c757d.svg)
 
 [Runze Wang](https://rainzor.github.io/)<sup>1\*</sup>, [Fei Zha](https://char-1232323.github.io/zhafei.io/)<sup>1\*</sup>, [Bing He](https://github.com/hebing-sjtu)<sup>2\*</sup>, Ke Xu<sup>1</sup>, Zhongyuan Wu<sup>3</sup>,<br>
 [Yuxuan Xie](https://yuxuanxie.github.io/)<sup>4</sup>, Wenzheng Wu<sup>1</sup>, [Zhongyuan Liu](https://digiartomnis.github.io/index.html)<sup>1†</sup>, [Youcheng Cai](https://youchengcai.github.io/)<sup>1†</sup>, [Ligang Liu](http://staff.ustc.edu.cn/~lgliu/)<sup>1</sup>
@@ -21,10 +22,12 @@
 
 ContextRenderer turns game-engine proxies into video, updating each chunk with the current prompt, subject references, and visual history.
 
-## News
+## Release Plan
 
-- **2026-11-28** · Added the overview film and interactive demos to the [project page](https://rainzor.github.io/contextrenderer/).
-- **2026-11-19** · Submitted the [paper to arXiv](https://arxiv.org/abs/2611.25838) and added the first project page with the teaser.
+- [x] Paper & Supplementary Material ([arXiv](https://arxiv.org/abs/2611.25838))
+- [x] Project Page & Interactive Demos ([Website](https://rainzor.github.io/contextrenderer/))
+- [ ] Code (coming soon)
+- [ ] Model Weights (coming soon)
 
 ## Overview
 
