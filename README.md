@@ -24,8 +24,8 @@ ContextRenderer turns game-engine proxies into video, updating each chunk with t
 
 ## Release Plan
 
-- [x] Paper & Supplementary Material ([arXiv](https://arxiv.org/abs/2611.25838))
-- [x] Project Page & Interactive Demos ([Website](https://rainzor.github.io/contextrenderer/))
+- [x] Paper ([arXiv](https://arxiv.org/abs/2611.25838))
+- [x] Project Page ([Website](https://rainzor.github.io/contextrenderer/))
 - [ ] Code (coming soon)
 - [ ] Model Weights (coming soon)
 
