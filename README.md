@@ -50,8 +50,6 @@ A traveler crosses the same river in a paper forest and a candy valley. Both ren
 
 [![Four proxy and render pairs showing a frontier vault, an Apache flight, a wafer alley and a passenger leaving a palanquin on an ukiyo-e night street.](assets/gallery/worlds.webp)](assets/gallery/worlds.mp4)
 
-*Candy valley and Paper stage are earlier renders included for comparison.*
-
 <a name="dynamic-context"></a>
 
 ## 🎬 Dynamic Context
@@ -125,7 +123,7 @@ The paper’s metrics and the [overview film](assets/overview.mp4) reflect earli
 
 ## 🙏 Acknowledgments
 
-Our inference code builds on [SolarRenderer](https://github.com/Enderfga/SolarRenderer), [SolarWM](https://github.com/Junchao-cs/SolarWM), and [Diffusers](https://github.com/huggingface/diffusers).
+Our inference code builds on [SolarRenderer](https://github.com/Enderfga/SolarRenderer), [SolarWM](https://github.com/Junchao-cs/SolarWM), [FramePack](https://github.com/lllyasviel/FramePack), and [Diffusers](https://github.com/huggingface/diffusers).
 
 <a name="license"></a>
 

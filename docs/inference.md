@@ -117,6 +117,6 @@ Record the Git commit and adapter SHA-256 with your results. Even with the same 
 
 ## Acknowledgments
 
-Our inference code builds on [SolarRenderer](https://github.com/Enderfga/SolarRenderer), [SolarWM](https://github.com/Junchao-cs/SolarWM) and [diffusers](https://github.com/huggingface/diffusers). Our four-step sampler builds on the [interval velocity formulation](https://arxiv.org/abs/2612.05524).
+Our inference code builds on [SolarRenderer](https://github.com/Enderfga/SolarRenderer), [SolarWM](https://github.com/Junchao-cs/SolarWM), [FramePack](https://github.com/lllyasviel/FramePack), and [Diffusers](https://github.com/huggingface/diffusers). Our four-step sampler builds on the [interval velocity formulation](https://arxiv.org/abs/2612.05524).
 
 See [LICENSE](../LICENSE) for the inference code, [NOTICE](../NOTICE) for attribution and media scope, and [LICENSE-MODEL](../LICENSE-MODEL) for the model terms. Label AI-generated results when sharing them.
