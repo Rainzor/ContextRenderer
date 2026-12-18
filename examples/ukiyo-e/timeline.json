@@ -1,0 +1,28 @@
+{
+  "chunks": [
+    "In a Japanese woodblock night street with flat indigo, persimmon, cream tones and bold key lines, the closed orange-timber wooden palanquin (<Subject 1>) drives away down the center of the street. In the opposite lane on the left, a single small indigo car with two warm headlights approaches rapidly, growing larger as it passes the camera on the far left. It clears the left edge before the palanquin slows. The lane between the car and the left curb stays clear. Pedestrians remain on the sidewalk.",
+    "The wooden palanquin (<Subject 1>) slows down and comes to a stop along the night street as the camera tracks behind it.",
+    "The left lattice panel of the palanquin (<Subject 1>) slides open and the man in an indigo cloud-and-wave kimono with a topknot and orange sash (<Subject 2>) steps out onto the street.",
+    "The man (<Subject 2>) stands in front of the open palanquin (<Subject 1>) with his back to the camera while the camera pushes closer through the end of the shot."
+  ],
+  "subjects": [
+    {
+      "path": "palanquin.png",
+      "description": "A wooden palanquin with orange posts, a curved roof and dark lattice panels",
+      "active_chunks": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "passenger.png",
+      "description": "A man with a topknot wearing an indigo kimono with orange patterns",
+      "active_chunks": [
+        2,
+        3
+      ]
+    }
+  ]
+}

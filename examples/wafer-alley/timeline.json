@@ -1,0 +1,20 @@
+{
+  "chunks": [
+    "The character climbs onto a crate.",
+    "The character jumps off the crate and runs.",
+    "The character runs toward another crate.",
+    "The character climbs over the crate."
+  ],
+  "subjects": [
+    {
+      "path": "subject.png",
+      "description": "a runner wearing a pink cap, a glossy pink jacket, purple trousers and yellow knee pads",
+      "active_chunks": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

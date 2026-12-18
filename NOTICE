@@ -1,0 +1,24 @@
+ContextRenderer — video inference
+Copyright 2026 ContextRenderer authors
+
+The Apache License in LICENSE covers the inference code. The adapter and base model
+are subject to separate terms. See LICENSE-MODEL. The gallery and example media include
+gameplay, project media, reference images and AI-generated videos. These assets
+are excluded from the code license.
+
+SolarRenderer
+Copyright 2026 SolarRenderer authors
+https://github.com/Enderfga/SolarRenderer
+Based on SolarWM, https://github.com/Junchao-cs/SolarWM
+Adapted under Apache-2.0. The position grids, token packing, attention plan and
+transformer integration were modified for ContextRenderer's history, dynamic
+references and single-device inference. No SolarRenderer runtime is required.
+
+diffusers
+Copyright 2025 The MiniMax Team and The HuggingFace Team
+https://github.com/huggingface/diffusers
+Apache-2.0. The H3 forward pass was modified to handle per-chunk attention,
+history projections and a shared H3 output projection.
+
+MiniMax H3 is licensed under the MiniMax H3 Community License Agreement, Copyright © 2026 MiniMax. All Rights Reserved.
+Obtain the original model from https://huggingface.co/MiniMaxAI/MiniMax-H3.

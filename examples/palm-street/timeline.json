@@ -1,0 +1,40 @@
+{
+  "style": "Hand-sculpted clay stop motion, subtly textured surfaces and miniature architecture",
+  "environment": "A coastal road slopes toward the ocean, ochre stucco buildings and a black bench on the left, tall palms along both sides",
+  "lighting": "Clear coastal midday sun and defined cast shadows",
+  "chunks": [
+    "One curly-haired man in a brick-red shirt walks away along the white paint stripe. His arms swing gently. Track behind his shoulders toward the ocean, past a bench on the left.",
+    "The red-shirted man keeps walking straight down the stripe. The camera follows at a steady distance. Open road fills the right side all the way to the curb.",
+    "The red-shirted man continues straight. Early in this interval, a sliver of olive green appears at the far right border. A single pedestrian in an open olive jacket, cream tee and tan trousers steps left into the road in profile.",
+    "The olive-jacketed pedestrian is fully visible on the right. He strides left across the far lane toward the yellow center lines. The camera stays behind the curly-haired man in red, keeping both men in frame.",
+    "The man in olive steps over the yellow lines and grows larger as he nears the camera. His jacket hangs open above tan trousers. To the left, the smaller red-shirted man keeps walking away along the white stripe.",
+    "The olive jacket passes close across the foreground from right to left. Midway through, it masks the red shirt for a few steps. As they separate, the same curly head and brick-red back reappear, still moving away along the stripe.",
+    "The olive-jacketed man clears the lower left edge. The red-shirted man continues alone at the same pace toward the blue ocean. Track straight behind him, his brown shoes alternating on the white line."
+  ],
+  "subjects": [
+    {
+      "path": "hero.png",
+      "description": "a curly-haired man in a brick red button-up shirt, dark brown trousers and brown shoes",
+      "active_chunks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "path": "entrant.png",
+      "description": "a dark-haired man in a light olive green jacket over a cream T-shirt, tan trousers and green shoes",
+      "active_chunks": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}
