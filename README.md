@@ -3,41 +3,62 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contextrenderer-lockup-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/contextrenderer-lockup-light.svg">
-  <img alt="ContextRenderer" src="assets/contextrenderer-lockup-light.svg" width="365">
+  <img alt="ContextRenderer" src="assets/contextrenderer-lockup-light.svg" width="425">
 </picture>
 
-**Dynamic-Context Video Generation for Interactive Game Worlds**
+<h2 align="center">Dynamic-Context Video Generation for Interactive Game Worlds</h2>
 
 [Runze&nbsp;Wang](https://rainzor.github.io/)<sup>1\*</sup>, [Fei&nbsp;Zha](https://char-1232323.github.io/zhafei.io/)<sup>1\*</sup>, [Bing&nbsp;He](https://github.com/hebing-sjtu)<sup>2\*</sup>, Ke&nbsp;Xu<sup>1</sup>, Zhongyuan&nbsp;Wu<sup>3</sup>,<br>
 [Yuxuan&nbsp;Xie](https://yuxuanxie.github.io/)<sup>4</sup>, Wenzheng&nbsp;Wu<sup>1</sup>, [Zhongyuan&nbsp;Liu](https://digiartomnis.github.io/index.html)<sup>1†</sup>, [Youcheng&nbsp;Cai](https://youchengcai.github.io/)<sup>1†</sup>, [Ligang&nbsp;Liu](http://staff.ustc.edu.cn/~lgliu/)<sup>1</sup><br>
 <sup>1</sup>USTC &nbsp;·&nbsp; <sup>2</sup>SJTU &nbsp;·&nbsp; <sup>3</sup>UBC &nbsp;·&nbsp; <sup>4</sup>HIT<br>
 <sup>\*</sup>Equal contribution &nbsp;·&nbsp; <sup>†</sup>Corresponding authors
 
-[Project Page](https://rainzor.github.io/contextrenderer/) &nbsp;·&nbsp; [Paper](https://arxiv.org/abs/2611.25838) &nbsp;·&nbsp; [Weights](https://huggingface.co/Rainzor/ContextRenderer)
+<p align="center">
+  <a href="https://rainzor.github.io/contextrenderer/"><img src="assets/links/project.png" alt="Project Page" width="130"></a>
+  <a href="https://arxiv.org/abs/2611.25838"><img src="assets/links/paper.png" alt="arXiv 2611.25838" width="138"></a>
+  <a href="https://rainzor.github.io/contextrenderer/#film"><img src="assets/links/video.png" alt="Video overview" width="130"></a>
+  <a href="https://huggingface.co/Rainzor/ContextRenderer"><img src="assets/links/weights.png" alt="Hugging Face weights" width="138"></a>
+</p>
+
+<p align="center"><strong>ContextRenderer</strong> lets you restyle a game world and direct the action as the shot unfolds.</p>
 
 </div>
 
-**ContextRenderer** turns a game-engine clip into a new video. The clip guides the action and camera path, while a first frame and a prompt set the look. A timeline lets you change the action or introduce a character partway through the shot.
+## ✨ Highlights
 
-**[ContextRenderer-H3-FAR-4step](https://huggingface.co/Rainzor/ContextRenderer/tree/main/H3-FAR-4step)** runs on **MiniMax-H3** with a BF16 adapter. It renders each chunk in **four steps** and outputs 1344 × 768 video at 24 fps.
+1. **Any Proxy, Any World.** Use depth, semantic masks, graybox animation, or gameplay to guide the action and camera path. A first frame and prompt set the look.
 
-## AnyProxy2AnyWorld
+2. **Dynamic Context for Interactive Generation.** Schedule prompts and character references on a timeline to change the action or introduce a new character mid-shot.
 
-The proxy can be a depth video, a sequence of semantic masks, a graybox animation, or gameplay footage. In the first comparison, a traveler wades through a paper forest and a candy valley. Both shots follow the same depth video, with a different first frame and prompt for each world.
+3. **Four-Step Autoregressive Rendering.** The MiniMax-H3 adapter renders each chunk in four denoising steps and carries a compressed visual history into the next chunk.
+
+<a name="anyproxy2anyworld"></a>
+
+## 🌍 AnyProxy2AnyWorld
+
+A traveler crosses the same river in a paper forest and a candy valley. Both renders follow one depth clip.
 
 [![A river crossing shown as a depth map, original game footage, a paper forest and a candy valley](assets/gallery/river.webp)](assets/gallery/river.mp4)
 
-[![The same wall vault in a semantic view, the original color clip, a brush painting and a paper diorama](assets/gallery/wall.webp)](assets/gallery/wall.mp4)
+[![The same wall vault in a semantic view, the original color clip, Ink wash and Paper stage](assets/gallery/wall.webp)](assets/gallery/wall.mp4)
 
 [![Four proxy and render pairs showing a frontier vault, an Apache flight, a wafer alley and a passenger leaving a palanquin on an ukiyo-e night street.](assets/gallery/worlds.webp)](assets/gallery/worlds.mp4)
 
-## Dynamic Context
+*Candy valley and Paper stage are earlier renders included for comparison.*
 
-The [timeline](docs/dynamic-context.md) specifies a prompt and active character references for each chunk. In **Palm Street**, the walker’s reference stays active throughout the shot. A second reference takes effect just before a pedestrian enters from the right and crosses in front of him.
+<a name="dynamic-context"></a>
+
+## 🎭 Dynamic Context
+
+In **Palm Street**, the [timeline](docs/dynamic-context.md) activates a second character reference at frame 68. A pedestrian in green enters from the right and crosses in front of the walker in red.
 
 [![A second character reference appears at frame 68. A man in green walks in front of the person in red.](assets/gallery/context.webp)](assets/gallery/context.mp4)
 
-## Quick Start
+<a name="quick-start"></a>
+
+## 🚀 Quick Start
+
+[ContextRenderer-H3-FAR-4step](https://huggingface.co/Rainzor/ContextRenderer/tree/main/H3-FAR-4step) renders silent 1344 × 768 video at 24 fps.
 
 ```bash
 git clone https://github.com/Rainzor/ContextRenderer.git
@@ -50,7 +71,7 @@ python -m pip install -e .
 
 <a name="download-the-weights"></a>
 
-Download the Ref2VA components of [MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) and the ContextRenderer adapter separately. The adapter goes in `weights/H3-FAR-4step/`.
+Download [MiniMax-H3 Ref2VA](https://huggingface.co/MiniMaxAI/MiniMax-H3) and the [BF16 adapter](https://huggingface.co/Rainzor/ContextRenderer) separately. Request access if prompted.
 
 ```bash
 hf auth login
@@ -63,7 +84,7 @@ hf download Rainzor/ContextRenderer \
 
 <a name="run-inference"></a>
 
-**Paper forest** renders the river crossing from a depth video and a single prompt. **Palm Street** pairs a semantic map with two timed character references.
+Try **Paper forest** with a depth clip or **Palm Street** with two timed character references.
 
 ```bash
 python scripts/render.py --example examples/paper-river --out river.mp4
@@ -72,7 +93,11 @@ python scripts/render.py --example examples/palm-street --out palm.mp4
 
 Browse all [seven examples](examples/) with their inputs and outputs, or follow the [inference guide](docs/inference.md) to render your own clips.
 
-## Citation
+<a name="citation"></a>
+
+## 📖 Citation
+
+The paper’s metrics and the [overview film](assets/overview.mp4) reflect earlier experiments.
 
 ```bibtex
 @article{wang2026contextrenderer,
@@ -90,10 +115,14 @@ Browse all [seven examples](examples/) with their inputs and outputs, or follow 
 }
 ```
 
-## Acknowledgments
+<a name="acknowledgments"></a>
+
+## 🙏 Acknowledgments
 
 Our inference code builds on [SolarRenderer](https://github.com/Enderfga/SolarRenderer), [SolarWM](https://github.com/Junchao-cs/SolarWM), and [Diffusers](https://github.com/huggingface/diffusers).
 
-## License
+<a name="license"></a>
+
+## 📄 License
 
 [Code](LICENSE) · [Model terms](LICENSE-MODEL) · [Credits and media terms](NOTICE)
