@@ -48,7 +48,7 @@ A traveler crosses the same river in a paper forest and a candy valley. Both ren
 
 <a name="dynamic-context"></a>
 
-## 🎭 Dynamic Context
+## 🎬 Dynamic Context
 
 In **Palm Street**, the [timeline](docs/dynamic-context.md) activates a second character reference at frame 68. A pedestrian in green enters from the right and crosses in front of the walker in red.
 
