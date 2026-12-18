@@ -24,6 +24,11 @@
 
 </div>
 
+## 📢 News
+
+- **2026-12-18** · We released the [inference code](src/contextrenderer/) and [BF16 adapter weights](https://huggingface.co/Rainzor/ContextRenderer) for **ContextRenderer-H3-FAR-4step**.
+- **2026-11-19** · We posted the [ContextRenderer paper](https://arxiv.org/abs/2611.25838) on arXiv.
+
 ## ✨ Highlights
 
 1. **Any Proxy, Any World.** Use depth, semantic masks, graybox animation, or gameplay to guide the action and camera path. A first frame and prompt set the look.
