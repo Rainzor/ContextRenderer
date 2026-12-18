@@ -18,6 +18,7 @@
   <a href="https://arxiv.org/abs/2611.25838"><img src="assets/links/paper.png" alt="arXiv 2611.25838" width="138"></a>
   <a href="https://rainzor.github.io/contextrenderer/#film"><img src="assets/links/video.png" alt="Video overview" width="130"></a>
   <a href="https://huggingface.co/Rainzor/ContextRenderer"><img src="assets/links/weights.png" alt="Hugging Face weights" width="138"></a>
+  <img src="assets/links/dataset.png" alt="Dataset release planned" width="146">
 </p>
 
 <p align="center"><strong>ContextRenderer</strong> lets you restyle a game world and direct the action as the shot unfolds.</p>
