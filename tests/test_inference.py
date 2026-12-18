@@ -12,7 +12,7 @@ import numpy as np
 
 from contextrenderer import ContextRendererPipeline
 from contextrenderer.cli import main
-from contextrenderer.inference.renderer import write_video
+from contextrenderer.utils.video import write_video
 
 EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
@@ -34,8 +34,8 @@ class InferenceTests(unittest.TestCase):
                 self.assertEqual((info.frames, info.chunks, info.subjects), expected)
 
     def test_renderer_import_and_base_manifest(self):
-        from contextrenderer.models.transformer import load_renderer
-        from contextrenderer.utils.base import PINS
+        from contextrenderer.backends.minimax_h3.transformer import load_renderer
+        from contextrenderer.backends.minimax_h3.base import PINS
 
         self.assertTrue(callable(load_renderer))
         self.assertIn("transformer/config.json", PINS["sha256"])
@@ -60,15 +60,15 @@ class InferenceTests(unittest.TestCase):
     def test_default_adapter_directory(self):
         expected = Path("weights/H3-FAR-4step").resolve()
         self.assertEqual(ContextRendererPipeline().weights, expected)
-        with patch("contextrenderer.utils.base.verify_base"), patch(
-            "contextrenderer.models.adapter.check_bundle", return_value=(Path("adapter.safetensors"), None)
+        with patch("contextrenderer.backends.minimax_h3.base.verify_base"), patch(
+            "contextrenderer.backends.minimax_h3.adapter.check_bundle", return_value=(Path("adapter.safetensors"), None)
         ) as adapter, redirect_stdout(io.StringIO()):
             main(["--check-models"])
         adapter.assert_called_once_with(expected)
 
     def test_model_check_dispatch(self):
-        with patch("contextrenderer.utils.base.verify_base") as base, patch(
-            "contextrenderer.models.adapter.check_bundle", return_value=(Path("adapter.safetensors"), None)
+        with patch("contextrenderer.backends.minimax_h3.base.verify_base") as base, patch(
+            "contextrenderer.backends.minimax_h3.adapter.check_bundle", return_value=(Path("adapter.safetensors"), None)
         ) as adapter, redirect_stdout(io.StringIO()):
             main(["--check-models", "--h3", "base", "--weights", "adapters"])
         base.assert_called_once_with(Path("base/Ref2VA").resolve())
@@ -90,7 +90,7 @@ class InferenceTests(unittest.TestCase):
 
     def test_fixed_steps_and_first_latent(self):
         import torch
-        from contextrenderer.inference.renderer import sample_chunk
+        from contextrenderer.backends.minimax_h3.inference import sample_chunk
 
         seen = []
         noise = torch.zeros(2, 3)
@@ -112,8 +112,8 @@ class InferenceTests(unittest.TestCase):
 
     def test_native_projection_is_preserved(self):
         import torch
-        from contextrenderer.models.adapter import shapes
-        from contextrenderer.models.transformer import Renderer
+        from contextrenderer.backends.minimax_h3.adapter import shapes
+        from contextrenderer.backends.minimax_h3.transformer import Renderer
 
         with torch.device("meta"):
             model = Renderer()
@@ -127,7 +127,7 @@ class InferenceTests(unittest.TestCase):
 
     def test_incompatible_adapter_version(self):
         import json
-        from contextrenderer.models.adapter import CONFIG, check_bundle
+        from contextrenderer.backends.minimax_h3.adapter import CONFIG, check_bundle
 
         with tempfile.TemporaryDirectory() as tmp:
             config = dict(CONFIG, format_version=2, dtype="bfloat16", sha256="0" * 64)

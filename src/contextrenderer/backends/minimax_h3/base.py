@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-from ..models.adapter import sha256
+from .adapter import sha256
 
 PINS = json.loads(Path(__file__).with_name("base.json").read_text())
 

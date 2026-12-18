@@ -11,8 +11,8 @@ from diffusers.models.transformers.transformer_minimax_h3 import (
 
 from .adapter import apply_adapter
 from .attention import segment_attention
-from ..inference.layout import TargetHistoryProjections
-from ..utils.native import transformer_state
+from .layout import TargetHistoryProjections
+from .native import transformer_state
 
 
 class ChunkAttention:

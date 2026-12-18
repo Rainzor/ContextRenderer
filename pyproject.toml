@@ -26,5 +26,4 @@ include = ["contextrenderer", "contextrenderer.*"]
 namespaces = false
 
 [tool.setuptools.package-data]
-"contextrenderer.utils" = ["base.json"]
-"contextrenderer.models" = ["config.json"]
+"contextrenderer.backends.minimax_h3" = ["base.json", "config.json"]

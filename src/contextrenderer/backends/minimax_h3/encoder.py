@@ -9,8 +9,8 @@ import numpy as np
 import torch
 from PIL import Image
 
-from ..inference.context import QWEN_ANCHOR_TOKENS, QWEN_SHEET_TOKENS
-from ..inference.layout import TextLayout
+from .context import QWEN_ANCHOR_TOKENS, QWEN_SHEET_TOKENS
+from .layout import TextLayout
 
 
 def _load_image(path, size):

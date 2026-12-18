@@ -1,1 +1,1 @@
-"""Base model verification, weight conversion and media codecs."""
+"""Media utilities shared across renderers."""

@@ -6,7 +6,8 @@ import math
 from collections.abc import Sequence
 from dataclasses import dataclass
 
-from ..models.adapter import DEFAULT_CONFIG, InferenceConfig
+from . import FPS
+from .adapter import DEFAULT_CONFIG, InferenceConfig
 from .layout import GROUP_LATENTS, N_P, ROPE_FRAMES_PER_LATENT, Geometry
 
 ANCHOR_SIZE = (1344, 768)
@@ -34,7 +35,12 @@ def sheet_rule_size(width: int, height: int) -> tuple[int, int]:
     return (rounded, SHEET_SHORT_SIDE) if width >= height else (SHEET_SHORT_SIDE, rounded)
 
 
-def qwen_timestamps(frames: list[int], fps: int = 24) -> str:
+def validate_sheet(width: int, height: int) -> None:
+    if sheet_rule_size(width, height) != SHEET_SIZE:
+        raise ValueError("Use landscape 3:2 subject sheets")
+
+
+def qwen_timestamps(frames: list[int], fps: int = FPS) -> str:
     parts = []
     for start, end in zip(frames[0::2], frames[1::2], strict=True):
         parts.append(f"<{(start + end) / 2 / fps:.1f} seconds>")
@@ -95,9 +101,6 @@ def global_prompt_text(caption: str) -> str:
             "is not shown.",
         ]
     )
-
-
-FPS = 24.0
 
 
 @dataclass(frozen=True)

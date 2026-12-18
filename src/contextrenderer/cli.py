@@ -46,12 +46,8 @@ def main(argv=None):
         if args.check_models:
             if args.check_inputs or any(clip.values()):
                 p.error("--check-models takes model paths only, without clip inputs")
-            from .models.adapter import check_bundle
-            from .utils.base import verify_base
-
-            verify_base(pipe.base)
+            path = pipe.check_models()
             print("Ref2VA code, configuration and shard sizes verified.")
-            path, _ = check_bundle(pipe.weights)
             print(f"Adapter header and SHA-256 verified: {path.name}")
             return
         if args.check_inputs:

@@ -5,9 +5,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from contextrenderer.inference.context import plan_frames
-from contextrenderer.inference.layout import history_slots
-from contextrenderer.models.adapter import CONFIG, DEFAULT_CONFIG, check_bundle, read_config
+from contextrenderer.backends.minimax_h3.context import plan_frames
+from contextrenderer.backends.minimax_h3.layout import history_slots
+from contextrenderer.backends.minimax_h3.adapter import CONFIG, DEFAULT_CONFIG, check_bundle, read_config
 
 
 class ConfigTests(unittest.TestCase):

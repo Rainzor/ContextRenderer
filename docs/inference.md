@@ -105,9 +105,15 @@ A Python `str` prompt is literal text. Use `pathlib.Path` for a prompt file. A `
 
 We rendered the [seven examples](../examples/) with the pinned [MiniMax H3 Ref2VA](https://huggingface.co/MiniMaxAI/MiniMax-H3/tree/12253298adb81e36757eabebb81d2ba1c0cc70cc/Ref2VA) base model, the [BF16 adapter](#model-files) and seed 0. All four denoising steps share the H3 output layer.
 
-Keep `config.json` next to the adapter. The loader verifies the adapter’s SHA-256 and checks the chunk size, history window and sampling schedule against the [bundled settings](../src/contextrenderer/models/config.json).
+Keep `config.json` next to the adapter. The loader verifies the adapter’s SHA-256 and checks the chunk size, history window and sampling schedule against the [bundled settings](../src/contextrenderer/backends/minimax_h3/config.json).
 
 Record the Git commit and adapter SHA-256 with your results. Even with the same seed, individual frames can vary between runs. Occlusions, fast camera turns and long shots can cause drift.
+
+## Code layout
+
+- [Pipeline](../src/contextrenderer/pipeline.py) and [CLI](../src/contextrenderer/cli.py) handle render requests, model checks and output paths.
+- [Clip inputs](../src/contextrenderer/context/) resolve examples and validate prompts, timelines and character references. [Video utilities](../src/contextrenderer/utils/video.py) handle resizing and MP4 files.
+- The [MiniMax H3 backend](../src/contextrenderer/backends/minimax_h3/backend.py) builds the frame plan and multimodal context. It verifies the adapter before calling the [renderer](../src/contextrenderer/backends/minimax_h3/inference.py).
 
 ## Acknowledgments
 

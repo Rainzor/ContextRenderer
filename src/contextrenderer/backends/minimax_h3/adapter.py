@@ -9,6 +9,8 @@ from pathlib import Path
 import torch
 from safetensors import safe_open
 
+from . import FPS
+
 BASE = "MiniMaxAI/MiniMax-H3"
 REVISION = "12253298adb81e36757eabebb81d2ba1c0cc70cc"
 FILENAME = "contextrenderer_h3_4step.safetensors"
@@ -39,7 +41,7 @@ CONFIG = {
     "lora_alpha": RANK,
     "components": ["control", "fewstep", "history", "proj_out"],
     **_PROFILE,
-    "fps": 24,
+    "fps": FPS,
     "resolution": [1344, 768],
     "proxy_resolution": [896, 512],
 }

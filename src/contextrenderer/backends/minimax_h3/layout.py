@@ -12,7 +12,7 @@ from functools import lru_cache
 import numpy as np
 import torch
 
-from ..models.attention import H3SegmentPlan, merge_spans
+from .attention import H3SegmentPlan, merge_spans
 
 # The native temporal codec maps each group of 17 frames to five latents.
 ROPE_FRAME_RESCALE = 5.0 / 3.0
